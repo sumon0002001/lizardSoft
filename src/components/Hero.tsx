@@ -1,51 +1,42 @@
-import { ChefHat } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
-function Hero() {
+export default function Hero() {
   return (
-    <section id="home" className="relative h-screen flex items-center justify-center overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: 'url(https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=1920)',
-        }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50"></div>
-      </div>
+    <section className="relative bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white overflow-hidden">
+      <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
+      <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent"></div>
 
-      <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
-        <div className="flex justify-center mb-6">
-          <ChefHat size={64} className="text-orange-400" />
-        </div>
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-          Authentic Indian Cuisine
-          <span className="block text-orange-400 text-4xl md:text-5xl mt-2">in the Heart of Malmö</span>
-        </h1>
-        <p className="text-xl md:text-2xl mb-12 text-gray-200 leading-relaxed">
-          Experience the rich flavors and aromatic spices of India, crafted with passion and tradition
-        </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href="#menu"
-            className="bg-orange-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-orange-700 transition-all transform hover:scale-105 shadow-xl"
-          >
-            View Menu
-          </a>
-          <a
-            href="#contact"
-            className="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white/20 transition-all border-2 border-white"
-          >
-            Reserve a Table
-          </a>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
+        <div className="text-center max-w-4xl mx-auto">
+          <div className="inline-block mb-6 px-4 py-2 bg-blue-500/20 border border-blue-400/30 rounded-full">
+            <span className="text-blue-300 text-sm font-medium">Lizard Soft</span>
+          </div>
+
+          <h1 className="text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+            Connect Your People & Data.{' '}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
+              With Lizard Soft.
+            </span>
+          </h1>
+
+          <p className="text-xl lg:text-2xl text-slate-300 mb-10 leading-relaxed">
+            Link up with your entire global network in the Lizard Soft Data World – the data-driven ecosystem
+            that empowers teams to solve problems that matter, together.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button className="group px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold text-lg transition-all duration-200 flex items-center justify-center gap-2 shadow-lg shadow-blue-500/30">
+              Get Started
+              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </button>
+            <button className="px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-lg font-semibold text-lg transition-all duration-200">
+              Watch Demo
+            </button>
+          </div>
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <div className="w-6 h-10 rounded-full border-2 border-white/50 flex items-start justify-center p-2">
-          <div className="w-1 h-3 bg-white/50 rounded-full animate-pulse"></div>
-        </div>
-      </div>
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
     </section>
   );
 }
-
-export default Hero;
